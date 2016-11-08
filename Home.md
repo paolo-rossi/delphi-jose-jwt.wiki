@@ -7,14 +7,10 @@
     1.3 What is JWS  
 2. Code samples  
     2.1 [[Create and sign a JWT|Creating-a-JWT]]  
-    2.2 Verifying a JWT  
-    2.3 Consuming a JWT  
-    2.4 Claim validation  
-    2.5 Custom claim validation  
-3. 
-
-
-https://github.com/paolo-rossi/delphi-jose-jwt/wiki/Creating-a-JWT
+    2.2 Verify a JWT (simpler way)  
+    2.3 Consume a JWT using a TJOSEConsumer  
+    2.4 Validate claims  
+    2.5 Validate custom claims  
 
 <a href="http://jwt.io/">![JWT on jwt.io](http://jwt.io/assets/badge-compatible.svg)</a>
 
