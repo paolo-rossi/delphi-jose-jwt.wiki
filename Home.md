@@ -6,7 +6,7 @@
     1.2 What is JWT  
     1.3 What is JWS  
 2. Code samples  
-    2.1 [[Create and sign a JWT|wiki/Creating-a-JWT]]  
+    2.1 [[Create and sign a JWT|Creating-a-JWT]]  
     2.2 Verifying a JWT  
     2.3 Consuming a JWT  
     2.4 Claim validation  
